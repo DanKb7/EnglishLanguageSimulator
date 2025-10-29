@@ -1,0 +1,25 @@
+chess:шахматы
+too:тоже
+to play:играть
+cool:классный
+chin:подбородок
+hobby:увлечение
+son:сын
+daughter:дочь
+look:искать
+to swim:плавать
+sweet:сладкое
+to sign:петь
+to cook:готовить
+ballet:балет
+jazz:джаз
+hockey:хоккей
+safe:безопасный
+jack:джек
+wife:жена
+likes:нравится
+husband:муж
+favorite:любимый
+do you like:тебе нравится
+hip-hop:хип-хоп
+sport:спорт
